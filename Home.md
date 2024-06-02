@@ -29,5 +29,3 @@ Explanation:
         volumes, and percentage price changes.
 
 
-![cryptohunter](https://github.com/CAUCORASEKO/cryptohunter/assets/156064242/7e194d4a-dacd-4495-adc9-bda81c2ee79b)
-
