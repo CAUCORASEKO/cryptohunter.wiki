@@ -28,4 +28,7 @@ Explanation:
         Finally, the script prints out the 6 most relevant trading pairs based on volume and volatility, displaying their symbols, total 
         volumes, and percentage price changes.
 
+![Cryptohunter](https://github.com/CAUCORASEKO/cryptohunter/assets/156064242/0a186392-0b63-4321-882c-448bfd4d3242)
+
+
 
