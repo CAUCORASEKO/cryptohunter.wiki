@@ -1,6 +1,8 @@
 Explanation:
 
     Imports and Initialization:
+![Cryptohunter drawio](https://github.com/CAUCORASEKO/cryptohunter/assets/156064242/5003f2c8-715c-4271-bd03-9a899daa8145)
+
         The script starts by importing the necessary libraries: Client from binance.client for interacting with the Binance API, and datetime 
         and timedelta from the datetime module for handling date and time operations.
         It then loads the API key and secret from a separate Secrets.py file to authenticate with the Binance API.
